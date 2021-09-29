@@ -1,0 +1,1 @@
+Welcome to the music-blog wiki! Its a music blog for guitar player, home producing. [music forum](https://artem-ali.com) is really interesting for listeners and players. 
